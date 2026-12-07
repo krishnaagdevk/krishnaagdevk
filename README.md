@@ -2,7 +2,6 @@
 
 Software Engineer specializing in high-performance **Flutter** mobile systems, **automated testing**, and **distributed backend pipelines**.
 
-🏆 **Grand Finale Winner** — Smart India Hackathon (SIH)  
 🚀 **Open Source Contributor** to [Kestra](https://github.com/kestra-io/kestra) (15k+ ⭐) — [Merged PR #20258](https://github.com/kestra-io/kestra/pull/20258)  
 🌐 **Portfolio:** [resume-fl-amber.vercel.app](https://resume-fl-amber.vercel.app/) | 💼 **LinkedIn:** [linkedin.com/in/krishna-agarwal-580ab425b](https://www.linkedin.com/in/krishna-agarwal-580ab425b/)
 
